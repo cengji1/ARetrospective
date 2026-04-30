@@ -31,6 +31,10 @@ backend/data/*
 # Generated chart/cache assets. Rebuild or re-index them locally when needed.
 backend/data/charts/
 
+# Local screenshot drafts that may show personal/admin-only pages.
+docs/images/my.png
+docs/images/admin.png
+
 # Python cache
 __pycache__/
 *.py[cod]
