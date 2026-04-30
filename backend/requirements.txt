@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlmodel==0.0.24
+pandas==2.2.3
+numpy==2.2.2
+akshare==1.17.85
+python-dotenv==1.0.1
+httpx==0.28.1
+playwright==1.58.0

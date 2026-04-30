@@ -1,0 +1,368 @@
+/*
+ * 文件说明：前端全局样式入口。
+ * 作用：集中定义 Tailwind 基础层、通用主题变量和页面级样式规则。
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;600;700&family=Noto+Serif+SC:wght@600;700&family=IBM+Plex+Mono:wght@500&display=swap"); /* 设置 @import url("https 样式属性，控制元素的视觉表现。 */
+
+@tailwind base; /* 引入 Tailwind CSS 的对应样式层，让项目可以使用 Tailwind 工具类。 */
+@tailwind components; /* 引入 Tailwind CSS 的对应样式层，让项目可以使用 Tailwind 工具类。 */
+@tailwind utilities; /* 引入 Tailwind CSS 的对应样式层，让项目可以使用 Tailwind 工具类。 */
+
+:root { /* 开始为 :root 选择器定义样式规则。 */
+  --ink-font-main: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; /* 设置 --ink-font-main 样式属性，控制元素的视觉表现。 */
+  --ink-font-display: "Noto Serif SC", serif; /* 设置 --ink-font-display 样式属性，控制元素的视觉表现。 */
+  --ink-font-mono: "IBM Plex Mono", Consolas, monospace; /* 设置 --ink-font-mono 样式属性，控制元素的视觉表现。 */
+  --ink-bg: #efe3cf; /* 设置 --ink-bg 样式属性，控制元素的视觉表现。 */
+  --ink-surface: #f8f2e4; /* 设置 --ink-surface 样式属性，控制元素的视觉表现。 */
+  --ink-surface-soft: #f6efdf; /* 设置 --ink-surface-soft 样式属性，控制元素的视觉表现。 */
+  --ink-line: #3b2e21; /* 设置 --ink-line 样式属性，控制元素的视觉表现。 */
+  --ink-line-soft: #8c7a64; /* 设置 --ink-line-soft 样式属性，控制元素的视觉表现。 */
+  --ink-text: #1f1a15; /* 设置 --ink-text 样式属性，控制元素的视觉表现。 */
+  --ink-muted: #6b5a47; /* 设置 --ink-muted 样式属性，控制元素的视觉表现。 */
+  --ink-accent: #b72914; /* 设置 --ink-accent 样式属性，控制元素的视觉表现。 */
+  --ink-accent-strong: #8e2a1b; /* 设置 --ink-accent-strong 样式属性，控制元素的视觉表现。 */
+  --ink-up: #bf3a20; /* 设置 --ink-up 样式属性，控制元素的视觉表现。 */
+  --ink-down: #2f7a57; /* 设置 --ink-down 样式属性，控制元素的视觉表现。 */
+}
+
+* {
+  box-sizing: border-box; /* 设置 box-sizing 样式属性，控制元素的视觉表现。 */
+}
+
+body { /* 开始为 body 选择器定义样式规则。 */
+  margin: 0; /* 设置 margin 样式属性，控制元素的视觉表现。 */
+  font-family: var(--ink-font-main); /* 设置 font-family 样式属性，控制元素的视觉表现。 */
+  color: var(--ink-text); /* 设置 color 样式属性，控制元素的视觉表现。 */
+  background: /* 设置 background 样式属性，控制元素的视觉表现。 */
+    radial-gradient(circle at 86% -12%, #fbf1de 0, transparent 44%), /* 定义这个选择器的样式规则，控制页面显示效果。 */
+    radial-gradient(circle at -8% 108%, #e4d6bf 0, transparent 46%), /* 定义这个选择器的样式规则，控制页面显示效果。 */
+    linear-gradient(120deg, #f0e8d8 0%, #e8dcc8 100%); /* 定义这个选择器的样式规则，控制页面显示效果。 */
+}
+
+::selection { /* 开始为 ::selection 选择器定义样式规则。 */
+  background: rgba(183, 41, 20, 0.22); /* 设置 background 样式属性，控制元素的视觉表现。 */
+  color: #1a0f0b; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.app-root { /* 开始为 .app-root 选择器定义样式规则。 */
+  position: relative; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  background: linear-gradient(120deg, #f0e8d8 0%, #e8dcc8 100%); /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.app-page { /* 开始为 .app-page 选择器定义样式规则。 */
+  height: 100%; /* 设置 height 样式属性，控制元素的视觉表现。 */
+  display: flex; /* 设置 display 样式属性，控制元素的视觉表现。 */
+  flex-direction: column; /* 设置 flex-direction 样式属性，控制元素的视觉表现。 */
+  color: var(--ink-text); /* 设置 color 样式属性，控制元素的视觉表现。 */
+  background: transparent; /* 设置 background 样式属性，控制元素的视觉表现。 */
+  overflow: hidden; /* 设置 overflow 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-backdrop { /* 开始为 .ink-backdrop 选择器定义样式规则。 */
+  position: fixed; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  inset: auto; /* 设置 inset 样式属性，控制元素的视觉表现。 */
+  pointer-events: none; /* 设置 pointer-events 样式属性，控制元素的视觉表现。 */
+  z-index: 0; /* 设置 z-index 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-blob-a, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.ink-blob-b { /* 开始为 .ink-blob-b 选择器定义样式规则。 */
+  width: 30rem; /* 设置 width 样式属性，控制元素的视觉表现。 */
+  height: 30rem; /* 设置 height 样式属性，控制元素的视觉表现。 */
+  border-radius: 999px; /* 设置 border-radius 样式属性，控制元素的视觉表现。 */
+  filter: blur(100px); /* 设置 filter 样式属性，控制元素的视觉表现。 */
+  opacity: 0.28; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-blob-a { /* 开始为 .ink-blob-a 选择器定义样式规则。 */
+  top: -12rem; /* 设置 top 样式属性，控制元素的视觉表现。 */
+  left: -9rem; /* 设置 left 样式属性，控制元素的视觉表现。 */
+  background: #d7c7ab; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-blob-b { /* 开始为 .ink-blob-b 选择器定义样式规则。 */
+  bottom: -14rem; /* 设置 bottom 样式属性，控制元素的视觉表现。 */
+  right: -10rem; /* 设置 right 样式属性，控制元素的视觉表现。 */
+  background: #cbb79f; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-grain { /* 开始为 .ink-grain 选择器定义样式规则。 */
+  inset: 0; /* 设置 inset 样式属性，控制元素的视觉表现。 */
+  opacity: 0.14; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+  background-image: /* 设置 background-image 样式属性，控制元素的视觉表现。 */
+    linear-gradient(rgba(0, 0, 0, 0.06) 1px, transparent 1px), /* 定义这个选择器的样式规则，控制页面显示效果。 */
+    linear-gradient(90deg, rgba(0, 0, 0, 0.06) 1px, transparent 1px); /* 定义这个选择器的样式规则，控制页面显示效果。 */
+  background-size: 26px 26px; /* 设置 background-size 样式属性，控制元素的视觉表现。 */
+}
+
+h1, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+h2, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+h3, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+h4 { /* 开始为 h4 选择器定义样式规则。 */
+  font-family: var(--ink-font-display); /* 设置 font-family 样式属性，控制元素的视觉表现。 */
+  letter-spacing: 0.02em; /* 设置 letter-spacing 样式属性，控制元素的视觉表现。 */
+}
+
+.font-mono, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.font-mono-luxe, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+kbd { /* 开始为 kbd 选择器定义样式规则。 */
+  font-family: var(--ink-font-mono) !important; /* 设置 font-family 样式属性，控制元素的视觉表现。 */
+}
+
+.text-white { /* 开始为 .text-white 选择器定义样式规则。 */
+  color: #fff7ec !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.hover\:text-white:hover { /* 开始为 .hover\:text-white:hover 选择器定义样式规则。 */
+  color: var(--ink-accent) !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.text-gray-100 { /* 开始为 .text-gray-100 选择器定义样式规则。 */
+  color: #2d241b !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.text-gray-200, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-gray-300 { /* 开始为 .text-gray-300 选择器定义样式规则。 */
+  color: #3f3022 !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.text-gray-400, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-gray-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-gray-600, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-gray-700 { /* 开始为 .text-gray-700 选择器定义样式规则。 */
+  color: var(--ink-muted) !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.text-blue-300, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-blue-400, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-blue-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-blue-600, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-slate-300, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-slate-500 { /* 开始为 .text-slate-500 选择器定义样式规则。 */
+  color: var(--ink-accent) !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+/* Ensure colored chips keep readable foreground text/icons. */
+[class*="bg-blue-9"][class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-8"][class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-7"][class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-6"][class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-9"][class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-8"][class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-7"][class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-6"][class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-9"][class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-8"][class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-7"][class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-9"][class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-8"][class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-7"][class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-amber-9"][class*="text-amber-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-amber-8"][class*="text-amber-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-yellow-9"][class*="text-yellow-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-yellow-8"][class*="text-yellow-"] { /* 开始为 [class*="bg-yellow-8"][class*="text-yellow-"] 选择器定义样式规则。 */
+  color: #fff7ec !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+[class*="bg-blue-9"] [class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-8"] [class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-7"] [class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-blue-6"] [class*="text-blue-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-9"] [class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-8"] [class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-7"] [class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-purple-6"] [class*="text-purple-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-9"] [class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-8"] [class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-red-7"] [class*="text-red-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-9"] [class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-8"] [class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-green-7"] [class*="text-green-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-amber-9"] [class*="text-amber-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-amber-8"] [class*="text-amber-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-yellow-9"] [class*="text-yellow-"], /* 定义这个选择器的样式规则，控制页面显示效果。 */
+[class*="bg-yellow-8"] [class*="text-yellow-"] { /* 开始为 [class*="bg-yellow-8"] [class*="text-yellow-"] 选择器定义样式规则。 */
+  color: #fff7ec !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.text-yellow-400, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-yellow-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-amber-300, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-amber-400, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.text-amber-500 { /* 开始为 .text-amber-500 选择器定义样式规则。 */
+  color: #9a6200 !important; /* 设置 color 样式属性，控制元素的视觉表现。 */
+}
+
+.bg-gray-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-gray-600, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-gray-700, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-gray-800, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-slate-800 { /* 开始为 .bg-slate-800 选择器定义样式规则。 */
+  background-color: #d8ccb5 !important; /* 设置 background-color 样式属性，控制元素的视觉表现。 */
+}
+
+.border-gray-400, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.border-gray-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.border-gray-600, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.border-gray-700, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.border-slate-700 { /* 开始为 .border-slate-700 选择器定义样式规则。 */
+  border-color: #6f5b45 !important; /* 设置 border-color 样式属性，控制元素的视觉表现。 */
+}
+
+.border-blue-500, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.border-blue-800, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.hover\:border-blue-500:hover, /* 设置 .hover\ 样式属性，控制元素的视觉表现。 */
+.hover\:border-blue-600:hover, /* 设置 .hover\ 样式属性，控制元素的视觉表现。 */
+.hover\:border-blue-400:hover { /* 开始为 .hover\:border-blue-400:hover 选择器定义样式规则。 */
+  border-color: var(--ink-accent) !important; /* 设置 border-color 样式属性，控制元素的视觉表现。 */
+}
+
+.bg-blue-600, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-blue-700 { /* 开始为 .bg-blue-700 选择器定义样式规则。 */
+  background-color: var(--ink-accent) !important; /* 设置 background-color 样式属性，控制元素的视觉表现。 */
+}
+
+.bg-blue-900\/20, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+.bg-blue-900\/30 { /* 开始为 .bg-blue-900\/30 选择器定义样式规则。 */
+  background-color: rgba(183, 41, 20, 0.14) !important; /* 设置 background-color 样式属性，控制元素的视觉表现。 */
+}
+
+.bg-gradient-to-r.from-blue-900\/20.to-purple-900\/20 { /* 开始为 .bg-gradient-to-r.from-blue-900\/20.to-purple-900\/20 选择器定义样式规则。 */
+  background: linear-gradient(90deg, rgba(183, 41, 20, 0.16), rgba(142, 42, 27, 0.1)) !important; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-panel { /* 开始为 .ink-panel 选择器定义样式规则。 */
+  position: relative; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  border-width: 1.5px !important; /* 设置 border-width 样式属性，控制元素的视觉表现。 */
+  border-radius: 10px !important; /* 设置 border-radius 样式属性，控制元素的视觉表现。 */
+  box-shadow: 0 12px 24px rgba(61, 44, 27, 0.12); /* 设置 box-shadow 样式属性，控制元素的视觉表现。 */
+  overflow: hidden; /* 设置 overflow 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-panel::before { /* 开始为 .ink-panel::before 选择器定义样式规则。 */
+  content: ""; /* 设置 content 样式属性，控制元素的视觉表现。 */
+  position: absolute; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  top: 8px; /* 设置 top 样式属性，控制元素的视觉表现。 */
+  left: 8px; /* 设置 left 样式属性，控制元素的视觉表现。 */
+  width: 14px; /* 设置 width 样式属性，控制元素的视觉表现。 */
+  height: 14px; /* 设置 height 样式属性，控制元素的视觉表现。 */
+  border-top: 2px solid var(--ink-accent); /* 设置 border-top 样式属性，控制元素的视觉表现。 */
+  border-left: 2px solid var(--ink-accent); /* 设置 border-left 样式属性，控制元素的视觉表现。 */
+  pointer-events: none; /* 设置 pointer-events 样式属性，控制元素的视觉表现。 */
+  opacity: 0.88; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-panel-soft { /* 开始为 .ink-panel-soft 选择器定义样式规则。 */
+  position: relative; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  border: 1px solid #8c7a64; /* 设置 border 样式属性，控制元素的视觉表现。 */
+  border-radius: 10px; /* 设置 border-radius 样式属性，控制元素的视觉表现。 */
+  background: #f6efdf; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.ink-panel-soft::before { /* 开始为 .ink-panel-soft::before 选择器定义样式规则。 */
+  content: ""; /* 设置 content 样式属性，控制元素的视觉表现。 */
+  position: absolute; /* 设置 position 样式属性，控制元素的视觉表现。 */
+  top: 6px; /* 设置 top 样式属性，控制元素的视觉表现。 */
+  left: 6px; /* 设置 left 样式属性，控制元素的视觉表现。 */
+  width: 10px; /* 设置 width 样式属性，控制元素的视觉表现。 */
+  height: 10px; /* 设置 height 样式属性，控制元素的视觉表现。 */
+  border-top: 1px solid #b72914; /* 设置 border-top 样式属性，控制元素的视觉表现。 */
+  border-left: 1px solid #b72914; /* 设置 border-left 样式属性，控制元素的视觉表现。 */
+  opacity: 0.6; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+  pointer-events: none; /* 设置 pointer-events 样式属性，控制元素的视觉表现。 */
+}
+
+button, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+input, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+select, /* 定义这个选择器的样式规则，控制页面显示效果。 */
+textarea { /* 开始为 textarea 选择器定义样式规则。 */
+  font-family: var(--ink-font-main); /* 设置 font-family 样式属性，控制元素的视觉表现。 */
+}
+
+button { /* 开始为 button 选择器定义样式规则。 */
+  transition: all 0.2s ease; /* 设置 transition 样式属性，控制元素的视觉表现。 */
+}
+
+button:hover { /* 开始为 button:hover 选择器定义样式规则。 */
+  transform: translateY(-1px); /* 设置 transform 样式属性，控制元素的视觉表现。 */
+}
+
+.custom-scrollbar::-webkit-scrollbar { /* 开始为 .custom-scrollbar::-webkit-scrollbar 选择器定义样式规则。 */
+  width: 5px; /* 设置 width 样式属性，控制元素的视觉表现。 */
+  height: 5px; /* 设置 height 样式属性，控制元素的视觉表现。 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track { /* 开始为 .custom-scrollbar::-webkit-scrollbar-track 选择器定义样式规则。 */
+  background: transparent; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb { /* 开始为 .custom-scrollbar::-webkit-scrollbar-thumb 选择器定义样式规则。 */
+  background: #8c765d; /* 设置 background 样式属性，控制元素的视觉表现。 */
+  border-radius: 6px; /* 设置 border-radius 样式属性，控制元素的视觉表现。 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { /* 开始为 .custom-scrollbar::-webkit-scrollbar-thumb:hover 选择器定义样式规则。 */
+  background: #6f5b45; /* 设置 background 样式属性，控制元素的视觉表现。 */
+}
+
+.custom-scrollbar { /* 开始为 .custom-scrollbar 选择器定义样式规则。 */
+  scrollbar-width: thin; /* 设置 scrollbar-width 样式属性，控制元素的视觉表现。 */
+  scrollbar-color: #8c765d transparent; /* 设置 scrollbar-color 样式属性，控制元素的视觉表现。 */
+}
+
+.no-scrollbar::-webkit-scrollbar { /* 开始为 .no-scrollbar::-webkit-scrollbar 选择器定义样式规则。 */
+  display: none; /* 设置 display 样式属性，控制元素的视觉表现。 */
+}
+
+.no-scrollbar { /* 开始为 .no-scrollbar 选择器定义样式规则。 */
+  -ms-overflow-style: none; /* 设置 -ms-overflow-style 样式属性，控制元素的视觉表现。 */
+  scrollbar-width: none; /* 设置 scrollbar-width 样式属性，控制元素的视觉表现。 */
+}
+
+@keyframes fadeInUp { /* 开始为 @keyframes fadeInUp 选择器定义样式规则。 */
+  from { /* 开始为 from 选择器定义样式规则。 */
+    opacity: 0; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+    transform: translate3d(0, 10px, 0); /* 设置 transform 样式属性，控制元素的视觉表现。 */
+  }
+
+  to { /* 开始为 to 选择器定义样式规则。 */
+    opacity: 1; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+    transform: translate3d(0, 0, 0); /* 设置 transform 样式属性，控制元素的视觉表现。 */
+  }
+}
+
+.animate-fade-in-up { /* 开始为 .animate-fade-in-up 选择器定义样式规则。 */
+  animation: fadeInUp 0.5s ease-out forwards; /* 设置 animation 样式属性，控制元素的视觉表现。 */
+}
+
+.animate-fade-in { /* 开始为 .animate-fade-in 选择器定义样式规则。 */
+  animation: fadeInUp 0.3s ease-out forwards; /* 设置 animation 样式属性，控制元素的视觉表现。 */
+}
+
+@keyframes newsnowItemEnter { /* 开始为 @keyframes newsnowItemEnter 选择器定义样式规则。 */
+  from { /* 开始为 from 选择器定义样式规则。 */
+    opacity: 0; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+    transform: translate3d(0, -12px, 0); /* 设置 transform 样式属性，控制元素的视觉表现。 */
+  }
+
+  to { /* 开始为 to 选择器定义样式规则。 */
+    opacity: 1; /* 设置 opacity 样式属性，控制元素的视觉表现。 */
+    transform: translate3d(0, 0, 0); /* 设置 transform 样式属性，控制元素的视觉表现。 */
+  }
+}
+
+.animate-newsnow-item-enter { /* 开始为 .animate-newsnow-item-enter 选择器定义样式规则。 */
+  animation: newsnowItemEnter 0.45s ease-out forwards; /* 设置 animation 样式属性，控制元素的视觉表现。 */
+}
+
+@media (prefers-reduced-motion: reduce) { /* 开始为 @media (prefers-reduced-motion: reduce) 选择器定义样式规则。 */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important; /* 设置 animation-duration 样式属性，控制元素的视觉表现。 */
+    animation-iteration-count: 1 !important; /* 设置 animation-iteration-count 样式属性，控制元素的视觉表现。 */
+    transition-duration: 0.01ms !important; /* 设置 transition-duration 样式属性，控制元素的视觉表现。 */
+    scroll-behavior: auto !important; /* 设置 scroll-behavior 样式属性，控制元素的视觉表现。 */
+  }
+}

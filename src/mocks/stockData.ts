@@ -1,0 +1,25 @@
+/*
+ * 文件说明：stockData模拟数据。
+ * 作用：用于本地开发或接口缺失时提供前端页面可展示的占位业务数据。
+ */
+
+import type { Stock } from '../types/stock'; // 导入 ../types/stock，让本文件能调用对应的函数、类型或组件。
+
+/** 涨停个股模拟数据 */
+export const STOCK_DB: Stock[] = [  // 定义 STOCK_DB，保存当前模块需要的配置、数据或中间结果。
+  { code: "603103", name: "横店影视", limitPct: 10.02, price: "30.86", amount: 270000000, floatVal: 19570000000, totalVal: 19570000000, turnover: 1.38, sealMoney: 107000000, firstTime: "09:25:02", sealTime: "09:31:11", openCount: 1, board: 5, concepts: ["影视", "春节档"], reason: "春节档票房预期，影视板块领涨。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "603172", name: "万丰股份", limitPct: 10.00, price: "31.13", amount: 626000000, floatVal: 1559000000, totalVal: 4152000000, turnover: 43.31, sealMoney: 150000000, firstTime: "09:25:02", sealTime: "10:27:38", openCount: 3, board: 4, concepts: ["纺织", "次新"], reason: "次新股活跃，高换手妖股属性。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "000995", name: "皇台酒业", limitPct: 9.99, price: "19.27", amount: 857000000, floatVal: 3419000000, totalVal: 3419000000, turnover: 25.70, sealMoney: 40950000, firstTime: "09:33:15", sealTime: "09:57:45", openCount: 5, board: 4, concepts: ["白酒", "ST摘帽"], reason: "业绩扭亏为盈，消费复苏预期。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "603618", name: "杭电股份", limitPct: 9.96, price: "10.93", amount: 489000000, floatVal: 7557000000, totalVal: 7557000000, turnover: 6.48, sealMoney: 246000000, firstTime: "09:25:01", sealTime: "09:37:31", openCount: 1, board: 3, concepts: ["特高压", "海缆"], reason: "电网投资加大，特高压建设提速。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "002830", name: "名雕股份", limitPct: 10.01, price: "28.14", amount: 424000000, floatVal: 1881000000, totalVal: 3752000000, turnover: 23.26, sealMoney: 247000000, firstTime: "09:48:57", sealTime: "09:50:03", openCount: 1, board: 3, concepts: ["装修", "地产链"], reason: "地产后周期逻辑，装修需求回暖。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "301362", name: "民爆光电", limitPct: 20.01, price: "64.78", amount: 36050000, floatVal: 1922000000, totalVal: 6781000000, turnover: 1.88, sealMoney: 480000000, firstTime: "09:25:00", sealTime: "09:25:00", openCount: 0, board: 2, concepts: ["LED", "专精特新"], reason: "业绩预告大增，一字板加速。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "000533", name: "顺钠股份", limitPct: 9.98, price: "10.14", amount: 961000000, floatVal: 6945000000, totalVal: 7005000000, turnover: 14.27, sealMoney: 161000000, firstTime: "09:40:18", sealTime: "09:40:18", openCount: 0, board: 2, concepts: ["电气设备", "国资"], reason: "输配电设备出海逻辑，国企改革。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "002471", name: "中超控股", limitPct: 9.99, price: "9.47", amount: 543200000, floatVal: 12710000000, totalVal: 12960000000, turnover: 44.89, sealMoney: 166000000, firstTime: "11:19:33", sealTime: "14:37:51", openCount: 1, board: 2, concepts: ["电缆", "特高压"], reason: "电网设备补涨，高换手接力。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "600785", name: "新华百货", limitPct: 9.99, price: "25.65", amount: 1135000000, floatVal: 5787000000, totalVal: 5787000000, turnover: 20.70, sealMoney: 81840000, firstTime: "13:48:39", sealTime: "13:48:39", openCount: 0, board: 2, concepts: ["零售", "消费"], reason: "消费复苏，商业百货板块活跃。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "002112", name: "三变科技", limitPct: 9.99, price: "23.79", amount: 2467000000, floatVal: 6235000000, totalVal: 6997000000, turnover: 41.51, sealMoney: 157000000, firstTime: "14:05:27", sealTime: "14:05:27", openCount: 0, board: 2, concepts: ["变压器", "储能"], reason: "变压器出口需求旺盛。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "600266", name: "城建发展", limitPct: 10.09, price: "6.00", amount: 329000000, floatVal: 12450000000, totalVal: 12450000000, turnover: 2.64, sealMoney: 126000000, firstTime: "09:25:02", sealTime: "10:02:23", openCount: 1, board: 1, concepts: ["房地产", "北京"], reason: "一线城市地产政策放松预期。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "600683", name: "京投发展", limitPct: 10.10, price: "5.45", amount: 46630000, floatVal: 4037000000, totalVal: 4037000000, turnover: 1.16, sealMoney: 88620000, firstTime: "09:25:02", sealTime: "09:25:02", openCount: 0, board: 1, concepts: ["房地产", "TOD"], reason: "房地产板块异动，TOD模式。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "688516", name: "奥特维", limitPct: 20.00, price: "116.24", amount: 157000000, floatVal: 3658000000, totalVal: 3665000000, turnover: 4.43, sealMoney: 95850000, firstTime: "09:42:50", sealTime: "10:53:50", openCount: 4, board: 1, concepts: ["光伏设备", "串焊机"], reason: "光伏设备龙头20CM涨停。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "300757", name: "罗博特科", limitPct: 20.00, price: "424.80", amount: 716900000, floatVal: 6400000000, totalVal: 7120000000, turnover: 11.50, sealMoney: 88560000, firstTime: "13:42:24", sealTime: "13:42:24", openCount: 0, board: 1, concepts: ["CPO", "自动化"], reason: "光模块自动化设备，CPO。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+  { code: "002785", name: "万里石", limitPct: 10.01, price: "45.62", amount: 872000000, floatVal: 8827000000, totalVal: 10340000000, turnover: 10.11, sealMoney: 38240000, firstTime: "13:25:45", sealTime: "14:29:24", openCount: 8, board: 1, concepts: ["建材", "石材"], reason: "装修建材，高端石材。" }, // 执行当前语句，完成该位置对应的数据处理或流程控制。
+];

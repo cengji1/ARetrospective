@@ -1,0 +1,260 @@
+{
+  "stocks": [
+    { "code": "603103", "name": "横店影视", "limitPct": 10.02, "price": "30.86", "amount": 270000000, "floatVal": 19570000000, "totalVal": 19570000000, "turnover": 1.38, "sealMoney": 107000000, "firstTime": "09:25:02", "sealTime": "09:31:11", "openCount": 1, "board": 5, "concepts": ["影视", "春节档"], "reason": "春节档票房预期，影视板块领涨。" },
+    { "code": "603172", "name": "万丰股份", "limitPct": 10.00, "price": "31.13", "amount": 626000000, "floatVal": 1559000000, "totalVal": 4152000000, "turnover": 43.31, "sealMoney": 150000000, "firstTime": "09:25:02", "sealTime": "10:27:38", "openCount": 3, "board": 4, "concepts": ["纺织", "次新"], "reason": "次新股活跃，高换手妖股属性。" },
+    { "code": "000995", "name": "皇台酒业", "limitPct": 9.99, "price": "19.27", "amount": 857000000, "floatVal": 3419000000, "totalVal": 3419000000, "turnover": 25.70, "sealMoney": 40950000, "firstTime": "09:33:15", "sealTime": "09:57:45", "openCount": 5, "board": 4, "concepts": ["白酒", "ST摘帽"], "reason": "业绩扭亏为盈，消费复苏预期。" },
+    { "code": "603618", "name": "杭电股份", "limitPct": 9.96, "price": "10.93", "amount": 489000000, "floatVal": 7557000000, "totalVal": 7557000000, "turnover": 6.48, "sealMoney": 246000000, "firstTime": "09:25:01", "sealTime": "09:37:31", "openCount": 1, "board": 3, "concepts": ["特高压", "海缆"], "reason": "电网投资加大，特高压建设提速。" },
+    { "code": "002830", "name": "名雕股份", "limitPct": 10.01, "price": "28.14", "amount": 424000000, "floatVal": 1881000000, "totalVal": 3752000000, "turnover": 23.26, "sealMoney": 247000000, "firstTime": "09:48:57", "sealTime": "09:50:03", "openCount": 1, "board": 3, "concepts": ["装修", "地产链"], "reason": "地产后周期逻辑，装修需求回暖。" },
+    { "code": "301362", "name": "民爆光电", "limitPct": 20.01, "price": "64.78", "amount": 36050000, "floatVal": 1922000000, "totalVal": 6781000000, "turnover": 1.88, "sealMoney": 480000000, "firstTime": "09:25:00", "sealTime": "09:25:00", "openCount": 0, "board": 2, "concepts": ["LED", "专精特新"], "reason": "业绩预告大增，一字板加速。" },
+    { "code": "000533", "name": "顺钠股份", "limitPct": 9.98, "price": "10.14", "amount": 961000000, "floatVal": 6945000000, "totalVal": 7005000000, "turnover": 14.27, "sealMoney": 161000000, "firstTime": "09:40:18", "sealTime": "09:40:18", "openCount": 0, "board": 2, "concepts": ["电气设备", "国资"], "reason": "输配电设备出海逻辑，国企改革。" },
+    { "code": "002471", "name": "中超控股", "limitPct": 9.99, "price": "9.47", "amount": 543200000, "floatVal": 12710000000, "totalVal": 12960000000, "turnover": 44.89, "sealMoney": 166000000, "firstTime": "11:19:33", "sealTime": "14:37:51", "openCount": 1, "board": 2, "concepts": ["电缆", "特高压"], "reason": "电网设备补涨，高换手接力。" },
+    { "code": "600785", "name": "新华百货", "limitPct": 9.99, "price": "25.65", "amount": 1135000000, "floatVal": 5787000000, "totalVal": 5787000000, "turnover": 20.70, "sealMoney": 81840000, "firstTime": "13:48:39", "sealTime": "13:48:39", "openCount": 0, "board": 2, "concepts": ["零售", "消费"], "reason": "消费复苏，商业百货板块活跃。" },
+    { "code": "002112", "name": "三变科技", "limitPct": 9.99, "price": "23.79", "amount": 2467000000, "floatVal": 6235000000, "totalVal": 6997000000, "turnover": 41.51, "sealMoney": 157000000, "firstTime": "14:05:27", "sealTime": "14:05:27", "openCount": 0, "board": 2, "concepts": ["变压器", "储能"], "reason": "变压器出口需求旺盛。" },
+    { "code": "600266", "name": "城建发展", "limitPct": 10.09, "price": "6.00", "amount": 329000000, "floatVal": 12450000000, "totalVal": 12450000000, "turnover": 2.64, "sealMoney": 126000000, "firstTime": "09:25:02", "sealTime": "10:02:23", "openCount": 1, "board": 1, "concepts": ["房地产", "北京"], "reason": "一线城市地产政策放松预期。" },
+    { "code": "600683", "name": "京投发展", "limitPct": 10.10, "price": "5.45", "amount": 46630000, "floatVal": 4037000000, "totalVal": 4037000000, "turnover": 1.16, "sealMoney": 88620000, "firstTime": "09:25:02", "sealTime": "09:25:02", "openCount": 0, "board": 1, "concepts": ["房地产", "TOD"], "reason": "房地产板块异动，TOD模式。" },
+    { "code": "688516", "name": "奥特维", "limitPct": 20.00, "price": "116.24", "amount": 157000000, "floatVal": 3658000000, "totalVal": 3665000000, "turnover": 4.43, "sealMoney": 95850000, "firstTime": "09:42:50", "sealTime": "10:53:50", "openCount": 4, "board": 1, "concepts": ["光伏设备", "串焊机"], "reason": "光伏设备龙头20CM涨停。" },
+    { "code": "300757", "name": "罗博特科", "limitPct": 20.00, "price": "424.80", "amount": 716900000, "floatVal": 6400000000, "totalVal": 7120000000, "turnover": 11.50, "sealMoney": 88560000, "firstTime": "13:42:24", "sealTime": "13:42:24", "openCount": 0, "board": 1, "concepts": ["CPO", "自动化"], "reason": "光模块自动化设备，CPO。" },
+    { "code": "002785", "name": "万里石", "limitPct": 10.01, "price": "45.62", "amount": 872000000, "floatVal": 8827000000, "totalVal": 10340000000, "turnover": 10.11, "sealMoney": 38240000, "firstTime": "13:25:45", "sealTime": "14:29:24", "openCount": 8, "board": 1, "concepts": ["建材", "石材"], "reason": "装修建材，高端石材。" }
+  ],
+  "friedStocks": [
+    { "code": "603123", "name": "翠微股份", "limitPct": 4.5, "price": "12.45", "amount": 850000000, "floatVal": 5000000000, "totalVal": 8000000000, "turnover": 15.2, "sealMoney": 0, "firstTime": "09:35:00", "sealTime": "", "openCount": 0, "board": 0, "concepts": ["数字货币", "国资云"], "reason": "行业利好", "maxLimitPct": 10.02, "breakTime": "10:15:30" },
+    { "code": "002345", "name": "潮宏基", "limitPct": 2.1, "price": "6.80", "amount": 320000000, "floatVal": 4500000000, "totalVal": 6000000000, "turnover": 8.5, "sealMoney": 0, "firstTime": "09:42:00", "sealTime": "", "openCount": 0, "board": 0, "concepts": ["黄金", "消费"], "reason": "金价上涨", "maxLimitPct": 9.98, "breakTime": "13:45:10" },
+    { "code": "600519", "name": "模拟科技", "limitPct": -1.2, "price": "45.20", "amount": 1200000000, "floatVal": 15000000000, "totalVal": 20000000000, "turnover": 12.8, "sealMoney": 0, "firstTime": "09:31:00", "sealTime": "", "openCount": 0, "board": 0, "concepts": ["半导体", "国产替代"], "reason": "突发利好", "maxLimitPct": 10.00, "breakTime": "09:32:15" },
+    { "code": "000625", "name": "长安汽车", "limitPct": 6.8, "price": "16.50", "amount": 2500000000, "floatVal": 80000000000, "totalVal": 100000000000, "turnover": 5.4, "sealMoney": 0, "firstTime": "10:05:00", "sealTime": "", "openCount": 0, "board": 0, "concepts": ["新能源车", "华为概念"], "reason": "销量大增", "maxLimitPct": 10.01, "breakTime": "14:20:00" },
+    { "code": "300059", "name": "东方财富", "limitPct": 12.5, "price": "14.20", "amount": 5600000000, "floatVal": 180000000000, "totalVal": 220000000000, "turnover": 4.2, "sealMoney": 0, "firstTime": "11:10:00", "sealTime": "", "openCount": 0, "board": 0, "concepts": ["券商", "互联网金融"], "reason": "牛市预期", "maxLimitPct": 20.00, "breakTime": "13:10:00" }
+  ],
+  "dragonTiger": [
+    {
+      "code": "603103", "name": "横店影视", "price": "30.86", "limitPct": 10.02,
+      "reason": "日涨幅偏离值达7%", "netAmount": 125000000,
+      "type": "机构榜", "score": 92,
+      "composition": { "institution": 45, "youzi": 30, "north": 15, "retail": 10 },
+      "stockHistory": { "winRate": 66, "avgPremium": 3.2, "records": [
+        { "date": "2023-12-15", "type": "机构净买入>5000万", "nextOpen": 2.1, "nextClose": 5.4 },
+        { "date": "2023-11-08", "type": "机构净买入>5000万", "nextOpen": -0.5, "nextClose": 1.2 },
+        { "date": "2023-10-22", "type": "机构净买入>5000万", "nextOpen": 3.5, "nextClose": 10.0 }
+      ]},
+      "day1": {
+        "buySeats": [
+          { "name": "机构专用", "amount": 45000000, "tag": "机构" },
+          { "name": "中信证券西安朱雀大街", "amount": 32000000, "tag": "游资" },
+          { "name": "国泰君安上海江苏路", "amount": 28000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 15000000, "tag": "量化" },
+          { "name": "东方财富拉萨团结路", "amount": 12000000, "tag": "散户" }
+        ],
+        "sellSeats": [
+          { "name": "沪股通专用", "amount": 28000000, "tag": "北向" },
+          { "name": "机构专用", "amount": 15000000, "tag": "机构" },
+          { "name": "中金公司上海分公司", "amount": 12000000, "tag": "量化" },
+          { "name": "招商证券深圳深南东路", "amount": 8000000, "tag": "游资" },
+          { "name": "东方财富拉萨东环路", "amount": 5000000, "tag": "散户" }
+        ]
+      },
+      "day3": {
+        "buySeats": [
+          { "name": "机构专用", "amount": 125000000, "tag": "机构" },
+          { "name": "中信证券西安朱雀大街", "amount": 82000000, "tag": "游资" },
+          { "name": "沪股通专用", "amount": 58000000, "tag": "北向" },
+          { "name": "国泰君安上海江苏路", "amount": 48000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 35000000, "tag": "量化" }
+        ],
+        "sellSeats": [
+          { "name": "沪股通专用", "amount": 68000000, "tag": "北向" },
+          { "name": "机构专用", "amount": 45000000, "tag": "机构" },
+          { "name": "中金公司上海分公司", "amount": 32000000, "tag": "量化" },
+          { "name": "招商证券深圳深南东路", "amount": 18000000, "tag": "游资" },
+          { "name": "东方财富拉萨东环路", "amount": 15000000, "tag": "散户" }
+        ]
+      }
+    },
+    {
+      "code": "603618", "name": "杭电股份", "price": "10.93", "limitPct": 9.96,
+      "reason": "连续三个交易日内，涨幅偏离值累计达20%", "netAmount": 58000000,
+      "type": "混合榜", "score": 75,
+      "composition": { "institution": 20, "youzi": 50, "north": 0, "retail": 30 },
+      "stockHistory": { "winRate": 45, "avgPremium": 1.1, "records": [
+        { "date": "2023-09-12", "type": "游资主导", "nextOpen": 0.8, "nextClose": -2.4 },
+        { "date": "2023-08-05", "type": "游资主导", "nextOpen": -1.2, "nextClose": 3.5 }
+      ]},
+      "day1": {
+        "buySeats": [
+          { "name": "中信建投杭州庆春路", "amount": 35000000, "tag": "游资" },
+          { "name": "机构专用", "amount": 22000000, "tag": "机构" },
+          { "name": "中国银河北京中关村", "amount": 18000000, "tag": "游资" },
+          { "name": "华泰证券天津东丽开发区", "amount": 11000000, "tag": "游资" },
+          { "name": "东方财富拉萨团结路", "amount": 9000000, "tag": "散户" }
+        ],
+        "sellSeats": [
+          { "name": "机构专用", "amount": 45000000, "tag": "机构" },
+          { "name": "机构专用", "amount": 20000000, "tag": "机构" },
+          { "name": "国信证券深圳泰然九路", "amount": 15000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 10000000, "tag": "量化" },
+          { "name": "中信证券上海分公司", "amount": 8000000, "tag": "量化" }
+        ]
+      },
+      "day3": {
+        "buySeats": [
+          { "name": "中信建投杭州庆春路", "amount": 55000000, "tag": "游资" },
+          { "name": "机构专用", "amount": 42000000, "tag": "机构" },
+          { "name": "中国银河北京中关村", "amount": 28000000, "tag": "游资" },
+          { "name": "华泰证券天津东丽开发区", "amount": 21000000, "tag": "游资" },
+          { "name": "东方财富拉萨团结路", "amount": 19000000, "tag": "散户" }
+        ],
+        "sellSeats": [
+          { "name": "机构专用", "amount": 75000000, "tag": "机构" },
+          { "name": "机构专用", "amount": 40000000, "tag": "机构" },
+          { "name": "国信证券深圳泰然九路", "amount": 25000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 20000000, "tag": "量化" },
+          { "name": "中信证券上海分公司", "amount": 18000000, "tag": "量化" }
+        ]
+      }
+    },
+    {
+      "code": "300757", "name": "罗博特科", "price": "424.80", "limitPct": 20.00,
+      "reason": "日涨幅偏离值达15%", "netAmount": -25000000,
+      "type": "分歧榜", "score": 60,
+      "composition": { "institution": 25, "youzi": 35, "north": 30, "retail": 10 },
+      "stockHistory": { "winRate": 55, "avgPremium": 2.2, "records": [
+        { "date": "2023-11-20", "type": "深股通净买入", "nextOpen": 1.5, "nextClose": 6.8 }
+      ]},
+      "day1": {
+        "buySeats": [
+          { "name": "深股通专用", "amount": 55000000, "tag": "北向" },
+          { "name": "机构专用", "amount": 30000000, "tag": "机构" },
+          { "name": "中信证券上海溧阳路", "amount": 25000000, "tag": "游资" },
+          { "name": "国泰君安三亚迎宾路", "amount": 15000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 10000000, "tag": "量化" }
+        ],
+        "sellSeats": [
+          { "name": "机构专用", "amount": 80000000, "tag": "机构" },
+          { "name": "机构专用", "amount": 40000000, "tag": "机构" },
+          { "name": "中金公司上海分公司", "amount": 30000000, "tag": "量化" },
+          { "name": "招商证券交易单元", "amount": 20000000, "tag": "其他" },
+          { "name": "深股通专用", "amount": 15000000, "tag": "北向" }
+        ]
+      },
+      "day3": {
+        "buySeats": [
+          { "name": "深股通专用", "amount": 85000000, "tag": "北向" },
+          { "name": "机构专用", "amount": 50000000, "tag": "机构" },
+          { "name": "中信证券上海溧阳路", "amount": 35000000, "tag": "游资" },
+          { "name": "国泰君安三亚迎宾路", "amount": 25000000, "tag": "游资" },
+          { "name": "华泰证券总部", "amount": 20000000, "tag": "量化" }
+        ],
+        "sellSeats": [
+          { "name": "机构专用", "amount": 120000000, "tag": "机构" },
+          { "name": "机构专用", "amount": 60000000, "tag": "机构" },
+          { "name": "中金公司上海分公司", "amount": 40000000, "tag": "量化" },
+          { "name": "招商证券交易单元", "amount": 30000000, "tag": "其他" },
+          { "name": "深股通专用", "amount": 25000000, "tag": "北向" }
+        ]
+      }
+    }
+  ],
+  "homeMarket": {
+    "indices": [
+      { "name": "上证指数", "value": "2865.90", "change": "+1.25%", "amount": "4500亿", "status": "up" },
+      { "name": "深证成指", "value": "8845.32", "change": "+2.10%", "amount": "5600亿", "status": "up" },
+      { "name": "创业板指", "value": "1755.00", "change": "+2.55%", "amount": "2300亿", "status": "up" },
+      { "name": "北向资金", "value": "+85.4亿", "change": "流入", "amount": "", "status": "up" }
+    ],
+    "sentiment": {
+      "score": 82,
+      "temperature": "过热",
+      "limitUpCount": 69,
+      "limitDownCount": 2,
+      "friedRate": "18%",
+      "yesterdayPremium": "+3.5%"
+    },
+    "distribution": { "up": 3800, "down": 1200, "flat": 150 }
+  },
+  "homeLadder": [
+    { "board": 5, "stocks": [{ "code": "603103", "name": "横店影视", "concept": "影视传媒" }] },
+    { "board": 4, "stocks": [{ "code": "603172", "name": "万丰股份", "concept": "纺织" }, { "code": "000995", "name": "皇台酒业", "concept": "白酒" }] },
+    { "board": 3, "stocks": [{ "code": "603618", "name": "杭电股份", "concept": "特高压" }, { "code": "002830", "name": "名雕股份", "concept": "装修" }, { "code": "002XXX", "name": "模拟数据", "concept": "数据" }] },
+    { "board": 2, "stocks": [{ "code": "301362", "name": "民爆光电", "concept": "LED" }, { "code": "000533", "name": "顺钠股份", "concept": "电网" }, { "code": "002471", "name": "中超控股", "concept": "特高压" }, { "code": "600785", "name": "新华百货", "concept": "零售" }, { "code": "002112", "name": "三变科技", "concept": "变压器" }] }
+  ],
+  "newsFeed": [
+    { "time": "14:35", "title": "【盘中异动】CPO板块持续走高，中际旭创创历史新高", "type": "red" },
+    { "time": "14:10", "title": "北向资金净流入超80亿元", "type": "red" },
+    { "time": "13:45", "title": "部分高位股出现筹码松动，注意炸板风险", "type": "warn" },
+    { "time": "11:30", "title": "午间休盘：三大指数集体大涨，成交额突破6000亿", "type": "normal" },
+    { "time": "10:15", "title": "半导体板块探底回升", "type": "normal" }
+  ],
+  "promotionStats": [
+    { "fromBoard": 1, "toBoard": 2, "total": 57, "success": 12, "rate": 21.1 },
+    { "fromBoard": 2, "toBoard": 3, "total": 12, "success": 5, "rate": 41.7 },
+    { "fromBoard": 3, "toBoard": 4, "total": 5, "success": 2, "rate": 40.0 },
+    { "fromBoard": 4, "toBoard": 5, "total": 2, "success": 1, "rate": 50.0 }
+  ],
+  "yesterdayStats": {
+    "date": "2026-02-06",
+    "totalCount": 57,
+    "avgPct": 3.5,
+    "successRate": 21.1,
+    "failRate": 12.3,
+    "greenRate": 8.8,
+    "profitEffect": "Strong"
+  },
+  "sectorStats": [
+    { "name": "房地产", "limitUpCount": 2, "friedCount": 0, "totalSealMoney": 214620000, "sectorChange": "+1.6%" },
+    { "name": "影视", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 107000000, "sectorChange": "+5.4%" },
+    { "name": "纺织", "limitUpCount": 1, "friedCount": 1, "totalSealMoney": 150000000, "sectorChange": "+4.2%" },
+    { "name": "白酒", "limitUpCount": 1, "friedCount": 1, "totalSealMoney": 40950000, "sectorChange": "+3.8%" },
+    { "name": "特高压", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 246000000, "sectorChange": "+4.2%" },
+    { "name": "装修", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 247000000, "sectorChange": "+3.5%" },
+    { "name": "LED", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 480000000, "sectorChange": "+2.3%" },
+    { "name": "电气设备", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 161000000, "sectorChange": "+4.8%" },
+    { "name": "电缆", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 166000000, "sectorChange": "+3.3%" },
+    { "name": "零售", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 81840000, "sectorChange": "+1.2%" },
+    { "name": "变压器", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 157000000, "sectorChange": "+3.1%" },
+    { "name": "光伏设备", "limitUpCount": 1, "friedCount": 1, "totalSealMoney": 95850000, "sectorChange": "+2.3%" },
+    { "name": "CPO", "limitUpCount": 1, "friedCount": 0, "totalSealMoney": 88560000, "sectorChange": "+3.6%" },
+    { "name": "建材", "limitUpCount": 1, "friedCount": 1, "totalSealMoney": 38240000, "sectorChange": "+2.2%" }
+  ],
+  "sectorFlows": [
+    { "sector": "房地产", "mainForce": { "buy": 150000000, "sell": 95000000 }, "retail": { "buy": 62000000, "sell": 48000000 }, "institution": { "buy": 45000000, "sell": 28000000 }, "netInflow": 86000000 },
+    { "sector": "影视", "mainForce": { "buy": 120000000, "sell": 60000000 }, "retail": { "buy": 45000000, "sell": 30000000 }, "institution": { "buy": 35000000, "sell": 18000000 }, "netInflow": 92000000 },
+    { "sector": "纺织", "mainForce": { "buy": 250000000, "sell": 180000000 }, "retail": { "buy": 110000000, "sell": 85000000 }, "institution": { "buy": 80000000, "sell": 55000000 }, "netInflow": 120000000 },
+    { "sector": "白酒", "mainForce": { "buy": 340000000, "sell": 280000000 }, "retail": { "buy": 150000000, "sell": 120000000 }, "institution": { "buy": 100000000, "sell": 75000000 }, "netInflow": 115000000 },
+    { "sector": "特高压", "mainForce": { "buy": 200000000, "sell": 100000000 }, "retail": { "buy": 80000000, "sell": 55000000 }, "institution": { "buy": 60000000, "sell": 30000000 }, "netInflow": 155000000 },
+    { "sector": "装修", "mainForce": { "buy": 180000000, "sell": 90000000 }, "retail": { "buy": 72000000, "sell": 50000000 }, "institution": { "buy": 55000000, "sell": 28000000 }, "netInflow": 139000000 },
+    { "sector": "LED", "mainForce": { "buy": 15000000, "sell": 8000000 }, "retail": { "buy": 6000000, "sell": 4000000 }, "institution": { "buy": 5000000, "sell": 2000000 }, "netInflow": 12000000 },
+    { "sector": "电气设备", "mainForce": { "buy": 380000000, "sell": 250000000 }, "retail": { "buy": 160000000, "sell": 120000000 }, "institution": { "buy": 120000000, "sell": 80000000 }, "netInflow": 210000000 },
+    { "sector": "电缆", "mainForce": { "buy": 220000000, "sell": 150000000 }, "retail": { "buy": 90000000, "sell": 70000000 }, "institution": { "buy": 65000000, "sell": 40000000 }, "netInflow": 115000000 },
+    { "sector": "零售", "mainForce": { "buy": 450000000, "sell": 350000000 }, "retail": { "buy": 200000000, "sell": 160000000 }, "institution": { "buy": 140000000, "sell": 100000000 }, "netInflow": 180000000 },
+    { "sector": "变压器", "mainForce": { "buy": 980000000, "sell": 700000000 }, "retail": { "buy": 400000000, "sell": 320000000 }, "institution": { "buy": 300000000, "sell": 200000000 }, "netInflow": 460000000 },
+    { "sector": "光伏设备", "mainForce": { "buy": 65000000, "sell": 40000000 }, "retail": { "buy": 28000000, "sell": 20000000 }, "institution": { "buy": 20000000, "sell": 12000000 }, "netInflow": 41000000 },
+    { "sector": "CPO", "mainForce": { "buy": 290000000, "sell": 180000000 }, "retail": { "buy": 120000000, "sell": 90000000 }, "institution": { "buy": 90000000, "sell": 55000000 }, "netInflow": 175000000 },
+    { "sector": "建材", "mainForce": { "buy": 350000000, "sell": 260000000 }, "retail": { "buy": 145000000, "sell": 115000000 }, "institution": { "buy": 105000000, "sell": 72000000 }, "netInflow": 153000000 }
+  ],
+  "sectorCatalysts": [
+    { "sector": "影视", "catalyst": "春节档票房预期创新高，多部电影定档引爆市场热情", "logic": "春节档历来是影视板块最强催化，票房预售数据超预期", "sustainability": "medium" },
+    { "sector": "纺织", "catalyst": "出口数据超预期，纺织服装板块受益人民币贬值", "logic": "汇率因素+海外补库存需求共振", "sustainability": "low" },
+    { "sector": "白酒", "catalyst": "春节消费旺季+业绩扭亏个股刺激板块情绪", "logic": "消费复苏逻辑，ST摘帽概念叠加", "sustainability": "medium" },
+    { "sector": "特高压", "catalyst": "国网年度投资计划超预期，特高压建设进入加速期", "logic": "电网投资加大，设备需求确定性强，订单兑现期", "sustainability": "high" },
+    { "sector": "装修", "catalyst": "地产后周期逻辑发酵，装修建材需求回暖信号明确", "logic": "房地产政策放松→竣工交付→装修需求链", "sustainability": "medium" },
+    { "sector": "LED", "catalyst": "业绩预告大增，专精特新标的受资金追捧", "logic": "LED芯片价格企稳回升+下游需求恢复", "sustainability": "medium" },
+    { "sector": "电气设备", "catalyst": "输配电设备出海逻辑+国企改革预期", "logic": "海外电网建设需求旺盛，国内设备厂商出口订单增长", "sustainability": "high" },
+    { "sector": "电缆", "catalyst": "电网设备补涨行情，特高压产业链资金溢出", "logic": "特高压→电缆→配电设备传导链", "sustainability": "low" },
+    { "sector": "房地产", "catalyst": "一线城市地产政策放松预期，北京区域个股领涨", "logic": "政策底→市场底→销售复苏逻辑", "sustainability": "medium" },
+    { "sector": "光伏设备", "catalyst": "光伏设备龙头20CM涨停，行业拐点信号", "logic": "产能出清+技术迭代（TOPCon/HJT）", "sustainability": "medium" },
+    { "sector": "CPO", "catalyst": "海外AI算力需求持续爆发，光模块订单饱满", "logic": "AI训练+推理→算力中心→光模块→CPO技术路线", "sustainability": "high" },
+    { "sector": "零售", "catalyst": "消费复苏信号+商业百货板块活跃", "logic": "线下消费回暖，百货公司客流恢复", "sustainability": "low" },
+    { "sector": "变压器", "catalyst": "变压器出口需求旺盛，海外订单持续增长", "logic": "全球电网改造+新能源并网→变压器需求", "sustainability": "high" },
+    { "sector": "储能", "catalyst": "储能政策利好+新能源配储需求提升", "logic": "新能源装机量增长→配套储能需求", "sustainability": "medium" },
+    { "sector": "建材", "catalyst": "高端石材需求回暖，装修建材板块联动", "logic": "地产竣工→装修→建材需求链", "sustainability": "low" }
+  ],
+  "sentimentHistory": [
+    { "date": "2026-01-26", "score": 42, "limitUpCount": 35, "friedRate": 28.5, "premium": -1.2 },
+    { "date": "2026-01-27", "score": 48, "limitUpCount": 40, "friedRate": 25.0, "premium": 0.5 },
+    { "date": "2026-01-28", "score": 53, "limitUpCount": 45, "friedRate": 22.0, "premium": 1.1 },
+    { "date": "2026-01-29", "score": 62, "limitUpCount": 52, "friedRate": 20.5, "premium": 1.8 },
+    { "date": "2026-01-30", "score": 71, "limitUpCount": 58, "friedRate": 18.0, "premium": 2.5 },
+    { "date": "2026-02-03", "score": 78, "limitUpCount": 63, "friedRate": 16.5, "premium": 3.0 },
+    { "date": "2026-02-04", "score": 88, "limitUpCount": 72, "friedRate": 12.0, "premium": 3.8 },
+    { "date": "2026-02-05", "score": 85, "limitUpCount": 68, "friedRate": 15.0, "premium": 3.2 },
+    { "date": "2026-02-06", "score": 75, "limitUpCount": 60, "friedRate": 19.5, "premium": 2.0 },
+    { "date": "2026-02-07", "score": 82, "limitUpCount": 69, "friedRate": 18.0, "premium": 3.5 }
+  ]
+}

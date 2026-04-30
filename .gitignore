@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/venv_broken_*/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Runtime data
+backend/data/*
+!backend/data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+*storage_state*.json
+
+# Generated chart/cache assets. Rebuild or re-index them locally when needed.
+backend/data/charts/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archives and local handoff material
+*.zip
+database_analysis_report.md
+search.cmd
+scripts/defense-code-search.ps1
+scripts/答辩代码检索.ps1
