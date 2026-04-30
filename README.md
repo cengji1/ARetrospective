@@ -173,25 +173,9 @@ npx -y newsnow-mcp-server
 
 来源和许可证见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
 
-## 开源发布说明
+## Security
 
-以下内容不应提交：
-
-- `.env`、`backend/.env`
-- API Key、Cookie、Session、浏览器 storage state
-- `backend/data/*.db*`
-- 日志文件
-- `node_modules/`、`backend/venv/`、`dist/`
-- `__pycache__/`、`*.pyc`
-- 本地答辩、论文、分析报告等非项目运行文件
-
-上传前建议再次扫描敏感信息：
-
-```bash
-Get-ChildItem -Recurse -File | Select-String -Pattern "API_KEY|TOKEN|COOKIE|SESSION|SECRET|ak_|tvly-"
-```
-
-安全问题反馈方式见 [SECURITY.md](./SECURITY.md)。
+Real API keys, cookies, browser storage state, SQLite databases and runtime logs should be kept in local environment files or local data directories. See [SECURITY.md](./SECURITY.md) for the security policy and secret handling guidance.
 
 ## License
 
